@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  display: flex;
+  background: #f9f9f9;
+}
+
+.videos {
+  flex: 1;
+  padding: 25px;
+  display: grid;
+
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+
+  gap: 25px;
+  overflow-y: auto;
+}
+
+@media (max-width: 900px) {
+  .videos {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    padding: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .videos {
+    grid-template-columns: 1fr;
+  }
+}
